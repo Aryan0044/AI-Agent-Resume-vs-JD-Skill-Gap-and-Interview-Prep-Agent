@@ -1,0 +1,5 @@
+Name: Kabir Malhotra
+Title: AI Engineer
+Experience: 2.5 years building LLM workflows and retrieval pipelines.
+Technical Skills: Python, LangChain, LangGraph, Ollama, FastAPI, Docker, SQL, Git, Pytest.
+Summary: Built local agentic pipelines using LangChain, LangGraph, and Ollama with structured Pydantic outputs and automated evaluation scripts.

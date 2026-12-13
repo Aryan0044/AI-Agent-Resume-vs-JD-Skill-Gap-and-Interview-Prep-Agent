@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-jd-skill-gap-agent"
+version = "1.0.0"
+description = "Resume vs. JD Skill Gap & Interview Prep Agent using Ollama 4B, LangGraph, MCP, and Langfuse"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.3.20",
+    "langgraph>=0.3.18",
+    "langchain-ollama>=0.2.3",
+    "langchain-mcp-adapters>=0.1.0",
+    "fastmcp>=2.0.0",
+    "langfuse>=2.59.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "python-dotenv>=1.0.1",
+    "rich>=13.9.0",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.40.0"]
+dev = ["pytest>=8.3.0"]
+
+[project.scripts]
+skill-gap-agent = "src.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

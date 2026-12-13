@@ -1,0 +1,5 @@
+Name: Ananya Iyer
+Title: DevOps & Cloud Engineer
+Experience: 5 years managing cloud infrastructure and CI/CD pipelines.
+Technical Skills: AWS, Docker, Kubernetes, Terraform, Linux, GitHub Actions, Prometheus, Grafana, Python.
+Summary: Automated multi-region AWS infrastructure with Terraform and Kubernetes clusters monitored via Prometheus and Grafana.

@@ -1,0 +1,444 @@
+[
+  {
+    "id": "case_01_backend_partial",
+    "candidate_name": "Aarav Sharma",
+    "role_title": "Senior Backend Engineer",
+    "resume_text": "Name: Aarav Sharma. Skills: Python, FastAPI, PostgreSQL, Docker, Redis, REST APIs, Git, Linux.",
+    "jd_text": "Role: Senior Backend Engineer. Required Skills: Python, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, Redis, REST APIs.",
+    "expected_resume_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker",
+      "Redis",
+      "REST APIs",
+      "Git",
+      "Linux"
+    ],
+    "expected_jd_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Redis",
+      "REST APIs"
+    ],
+    "expected_matched_skills": [
+      "docker",
+      "fastapi",
+      "postgresql",
+      "python",
+      "redis",
+      "rest apis"
+    ],
+    "expected_missing_skills": [
+      "aws",
+      "kubernetes"
+    ],
+    "expected_overlap_score": 75.0,
+    "expected_gap_severity": "LOW"
+  },
+  {
+    "id": "case_02_ds_to_mle_high_gap",
+    "candidate_name": "Priya Verma",
+    "role_title": "Machine Learning Engineer",
+    "resume_text": "Name: Priya Verma. Skills: Python, Pandas, NumPy, Scikit-learn, SQL, Tableau.",
+    "jd_text": "Role: Machine Learning Engineer. Required Skills: Python, PyTorch, Scikit-learn, Docker, Kubernetes, SQL, AWS, Apache Spark.",
+    "expected_resume_skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "SQL",
+      "Tableau"
+    ],
+    "expected_jd_skills": [
+      "Python",
+      "PyTorch",
+      "Scikit-learn",
+      "Docker",
+      "Kubernetes",
+      "SQL",
+      "AWS",
+      "Apache Spark"
+    ],
+    "expected_matched_skills": [
+      "python",
+      "scikit-learn",
+      "sql"
+    ],
+    "expected_missing_skills": [
+      "apache spark",
+      "aws",
+      "docker",
+      "kubernetes",
+      "pytorch"
+    ],
+    "expected_overlap_score": 37.5,
+    "expected_gap_severity": "HIGH"
+  },
+  {
+    "id": "case_03_sre_exact_100",
+    "candidate_name": "Ananya Iyer",
+    "role_title": "Platform Site Reliability Engineer",
+    "resume_text": "Name: Ananya Iyer. Skills: AWS, Docker, Kubernetes, Terraform, Linux, Prometheus, Grafana, Python.",
+    "jd_text": "Role: Platform Site Reliability Engineer. Required Skills: AWS, Docker, Kubernetes, Terraform, Linux, Prometheus, Grafana, Python.",
+    "expected_resume_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Linux",
+      "Prometheus",
+      "Grafana",
+      "Python"
+    ],
+    "expected_jd_skills": [
+      "AWS",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "Linux",
+      "Prometheus",
+      "Grafana",
+      "Python"
+    ],
+    "expected_matched_skills": [
+      "aws",
+      "docker",
+      "grafana",
+      "kubernetes",
+      "linux",
+      "prometheus",
+      "python",
+      "terraform"
+    ],
+    "expected_missing_skills": [],
+    "expected_overlap_score": 100.0,
+    "expected_gap_severity": "LOW"
+  },
+  {
+    "id": "case_04_frontend_to_fullstack",
+    "candidate_name": "Rohan Deshmukh",
+    "role_title": "Full-Stack Engineer",
+    "resume_text": "Name: Rohan Deshmukh. Skills: JavaScript, TypeScript, React, Next.js, Git, GraphQL.",
+    "jd_text": "Role: Full-Stack Engineer. Required Skills: TypeScript, React, Node.js, PostgreSQL, Docker, AWS, Git, REST APIs.",
+    "expected_resume_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Git",
+      "GraphQL"
+    ],
+    "expected_jd_skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Docker",
+      "AWS",
+      "Git",
+      "REST APIs"
+    ],
+    "expected_matched_skills": [
+      "git",
+      "react",
+      "typescript"
+    ],
+    "expected_missing_skills": [
+      "aws",
+      "docker",
+      "node.js",
+      "postgresql",
+      "rest apis"
+    ],
+    "expected_overlap_score": 37.5,
+    "expected_gap_severity": "HIGH"
+  },
+  {
+    "id": "case_05_ai_agent_near_match",
+    "candidate_name": "Kabir Malhotra",
+    "role_title": "AI Agent Engineer",
+    "resume_text": "Name: Kabir Malhotra. Skills: Python, LangChain, LangGraph, Ollama, FastAPI, Docker, Pytest.",
+    "jd_text": "Role: AI Agent Engineer. Required Skills: Python, LangChain, LangGraph, MCP, Ollama, FastAPI, Docker, Pytest.",
+    "expected_resume_skills": [
+      "Python",
+      "LangChain",
+      "LangGraph",
+      "Ollama",
+      "FastAPI",
+      "Docker",
+      "Pytest"
+    ],
+    "expected_jd_skills": [
+      "Python",
+      "LangChain",
+      "LangGraph",
+      "MCP",
+      "Ollama",
+      "FastAPI",
+      "Docker",
+      "Pytest"
+    ],
+    "expected_matched_skills": [
+      "docker",
+      "fastapi",
+      "langchain",
+      "langgraph",
+      "ollama",
+      "pytest",
+      "python"
+    ],
+    "expected_missing_skills": [
+      "mcp"
+    ],
+    "expected_overlap_score": 87.5,
+    "expected_gap_severity": "LOW"
+  },
+  {
+    "id": "case_06_alias_normalization",
+    "candidate_name": "Neha Kulkarni",
+    "role_title": "Cloud Backend Developer",
+    "resume_text": "Name: Neha Kulkarni. Skills: Py, Postgres, K8s, Amazon Web Services, NodeJS, ReactJS.",
+    "jd_text": "Role: Cloud Backend Developer. Required Skills: Python, PostgreSQL, Kubernetes, AWS, Node.js, React.",
+    "expected_resume_skills": [
+      "Py",
+      "Postgres",
+      "K8s",
+      "Amazon Web Services",
+      "NodeJS",
+      "ReactJS"
+    ],
+    "expected_jd_skills": [
+      "Python",
+      "PostgreSQL",
+      "Kubernetes",
+      "AWS",
+      "Node.js",
+      "React"
+    ],
+    "expected_matched_skills": [
+      "aws",
+      "kubernetes",
+      "node.js",
+      "postgresql",
+      "python",
+      "react"
+    ],
+    "expected_missing_skills": [],
+    "expected_overlap_score": 100.0,
+    "expected_gap_severity": "LOW"
+  },
+  {
+    "id": "case_07_data_engineer",
+    "candidate_name": "Vikram Joshi",
+    "role_title": "Senior Data Engineer",
+    "resume_text": "Name: Vikram Joshi. Skills: Python, SQL, PySpark, Apache Airflow, AWS, Docker.",
+    "jd_text": "Role: Senior Data Engineer. Required Skills: Python, SQL, Apache Spark, Apache Airflow, Apache Kafka, AWS, Terraform, Docker.",
+    "expected_resume_skills": [
+      "Python",
+      "SQL",
+      "PySpark",
+      "Apache Airflow",
+      "AWS",
+      "Docker"
+    ],
+    "expected_jd_skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Apache Airflow",
+      "Apache Kafka",
+      "AWS",
+      "Terraform",
+      "Docker"
+    ],
+    "expected_matched_skills": [
+      "apache airflow",
+      "apache spark",
+      "aws",
+      "docker",
+      "python",
+      "sql"
+    ],
+    "expected_missing_skills": [
+      "apache kafka",
+      "terraform"
+    ],
+    "expected_overlap_score": 75.0,
+    "expected_gap_severity": "LOW"
+  },
+  {
+    "id": "case_08_qa_automation",
+    "candidate_name": "Meera Nair",
+    "role_title": "QA Automation Engineer",
+    "resume_text": "Name: Meera Nair. Skills: Python, Pytest, Selenium, Git, CI/CD.",
+    "jd_text": "Role: QA Automation Engineer. Required Skills: Python, Pytest, Playwright, Docker, CI/CD, Git.",
+    "expected_resume_skills": [
+      "Python",
+      "Pytest",
+      "Selenium",
+      "Git",
+      "CI/CD"
+    ],
+    "expected_jd_skills": [
+      "Python",
+      "Pytest",
+      "Playwright",
+      "Docker",
+      "CI/CD",
+      "Git"
+    ],
+    "expected_matched_skills": [
+      "ci/cd",
+      "git",
+      "pytest",
+      "python"
+    ],
+    "expected_missing_skills": [
+      "docker",
+      "playwright"
+    ],
+    "expected_overlap_score": 66.67,
+    "expected_gap_severity": "MEDIUM"
+  },
+  {
+    "id": "case_09_security_analyst",
+    "candidate_name": "Siddharth Rao",
+    "role_title": "Cloud Security Analyst",
+    "resume_text": "Name: Siddharth Rao. Skills: Linux, Python, SIEM, OWASP, AWS.",
+    "jd_text": "Role: Cloud Security Analyst. Required Skills: Linux, Python, SIEM, OWASP, AWS, Kubernetes, Terraform, Prometheus.",
+    "expected_resume_skills": [
+      "Linux",
+      "Python",
+      "SIEM",
+      "OWASP",
+      "AWS"
+    ],
+    "expected_jd_skills": [
+      "Linux",
+      "Python",
+      "SIEM",
+      "OWASP",
+      "AWS",
+      "Kubernetes",
+      "Terraform",
+      "Prometheus"
+    ],
+    "expected_matched_skills": [
+      "aws",
+      "linux",
+      "owasp",
+      "python",
+      "siem"
+    ],
+    "expected_missing_skills": [
+      "kubernetes",
+      "prometheus",
+      "terraform"
+    ],
+    "expected_overlap_score": 62.5,
+    "expected_gap_severity": "MEDIUM"
+  },
+  {
+    "id": "case_10_bi_analyst",
+    "candidate_name": "Divya Menon",
+    "role_title": "Analytics Engineer",
+    "resume_text": "Name: Divya Menon. Skills: SQL, PowerBI, Tableau, Python, Pandas.",
+    "jd_text": "Role: Analytics Engineer. Required Skills: SQL, Power BI, Python, Apache Airflow, Git.",
+    "expected_resume_skills": [
+      "SQL",
+      "PowerBI",
+      "Tableau",
+      "Python",
+      "Pandas"
+    ],
+    "expected_jd_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "Apache Airflow",
+      "Git"
+    ],
+    "expected_matched_skills": [
+      "power bi",
+      "python",
+      "sql"
+    ],
+    "expected_missing_skills": [
+      "apache airflow",
+      "git"
+    ],
+    "expected_overlap_score": 60.0,
+    "expected_gap_severity": "MEDIUM"
+  },
+  {
+    "id": "case_11_zero_overlap_edge",
+    "candidate_name": "Arjun Patel",
+    "role_title": "Embedded Systems Engineer",
+    "resume_text": "Name: Arjun Patel. Skills: React, Next.js, CSS, GraphQL, Tableau.",
+    "jd_text": "Role: Embedded Systems Engineer. Required Skills: C, C++, RTOS, Linux, Embedded Firmware.",
+    "expected_resume_skills": [
+      "React",
+      "Next.js",
+      "CSS",
+      "GraphQL",
+      "Tableau"
+    ],
+    "expected_jd_skills": [
+      "C",
+      "C++",
+      "RTOS",
+      "Linux",
+      "Embedded Firmware"
+    ],
+    "expected_matched_skills": [],
+    "expected_missing_skills": [
+      "c",
+      "c++",
+      "embedded firmware",
+      "linux",
+      "rtos"
+    ],
+    "expected_overlap_score": 0.0,
+    "expected_gap_severity": "HIGH"
+  },
+  {
+    "id": "case_12_ml_nlp_specialist",
+    "candidate_name": "Tanvi Deshpande",
+    "role_title": "Applied NLP Engineer",
+    "resume_text": "Name: Tanvi Deshpande. Skills: Python, PyTorch, Scikit-learn, FastAPI, Docker, Git.",
+    "jd_text": "Role: Applied NLP Engineer. Required Skills: Python, PyTorch, LangChain, FastAPI, Docker, AWS.",
+    "expected_resume_skills": [
+      "Python",
+      "PyTorch",
+      "Scikit-learn",
+      "FastAPI",
+      "Docker",
+      "Git"
+    ],
+    "expected_jd_skills": [
+      "Python",
+      "PyTorch",
+      "LangChain",
+      "FastAPI",
+      "Docker",
+      "AWS"
+    ],
+    "expected_matched_skills": [
+      "docker",
+      "fastapi",
+      "python",
+      "pytorch"
+    ],
+    "expected_missing_skills": [
+      "aws",
+      "langchain"
+    ],
+    "expected_overlap_score": 66.67,
+    "expected_gap_severity": "MEDIUM"
+  }
+]

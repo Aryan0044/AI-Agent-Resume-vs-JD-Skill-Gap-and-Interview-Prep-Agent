@@ -1,0 +1,26 @@
+[
+  {
+    "id": "q1",
+    "description": "Backend Engineer vs Senior Backend Engineer JD (missing Kubernetes, AWS)",
+    "resume_path": "data/resumes/aarav_backend.txt",
+    "jd_path": "data/jds/senior_backend_engineer.txt"
+  },
+  {
+    "id": "q2",
+    "description": "Data Scientist vs ML Engineer JD (high gap in PyTorch, Docker, K8s, AWS, Spark)",
+    "resume_path": "data/resumes/priya_data_scientist.txt",
+    "jd_path": "data/jds/ml_engineer.txt"
+  },
+  {
+    "id": "q3",
+    "description": "DevOps Engineer vs Platform SRE JD (100% required skill coverage)",
+    "resume_path": "data/resumes/ananya_devops.txt",
+    "jd_path": "data/jds/platform_sre.txt"
+  },
+  {
+    "id": "q4",
+    "description": "AI Engineer vs AI Agent Engineer JD (missing MCP)",
+    "resume_path": "data/resumes/kabir_ai_agent.txt",
+    "jd_path": "data/jds/ai_agent_engineer.txt"
+  }
+]

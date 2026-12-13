@@ -1,0 +1,98 @@
+{
+  "trace_id": "tr_resume_jd_gap_example_001",
+  "name": "resume_jd_skill_gap_pipeline",
+  "session_id": "gap-session-demo001",
+  "tags": [
+    "resume-jd-gap-agent",
+    "model:qwen3:4b",
+    "development",
+    "cli-demo"
+  ],
+  "metadata": {
+    "orchestration": "sequential-plan-and-execute",
+    "num_ctx": 8192,
+    "recursion_limit": 6,
+    "active_mcp_tools": [
+      "read_file",
+      "list_directory",
+      "compute_skill_overlap",
+      "save_prep_sheet"
+    ]
+  },
+  "spans": [
+    {
+      "name": "extract_skills",
+      "type": "CHAIN",
+      "latency_ms": 2410.5,
+      "tokens": {
+        "prompt_tokens": 612,
+        "completion_tokens": 118,
+        "total_tokens": 730
+      },
+      "tool_calls": [
+        {
+          "tool": "filesystem:read_file",
+          "args": {
+            "path": "data/resumes/aarav_backend.txt"
+          }
+        },
+        {
+          "tool": "filesystem:read_file",
+          "args": {
+            "path": "data/jds/senior_backend_engineer.txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "score_gap",
+      "type": "TOOL",
+      "latency_ms": 14.2,
+      "tool_calls": [
+        {
+          "tool": "skill_gap_tools:compute_skill_overlap",
+          "output": {
+            "overlap_score": 75.0,
+            "gap_severity": "LOW",
+            "matched_skills": [
+              "docker",
+              "fastapi",
+              "postgresql",
+              "python",
+              "redis",
+              "rest apis"
+            ],
+            "missing_skills": [
+              "aws",
+              "kubernetes"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "generate_questions",
+      "type": "CHAIN",
+      "latency_ms": 4380.1,
+      "tokens": {
+        "prompt_tokens": 540,
+        "completion_tokens": 395,
+        "total_tokens": 935
+      },
+      "tool_calls": [
+        {
+          "tool": "skill_gap_tools:save_prep_sheet",
+          "output": {
+            "status": "saved",
+            "question_count": 5
+          }
+        }
+      ]
+    }
+  ],
+  "scores": {
+    "pydantic_schema_valid": 1.0,
+    "overlap_exact_match": 1.0,
+    "missing_skills_f1": 1.0
+  }
+}

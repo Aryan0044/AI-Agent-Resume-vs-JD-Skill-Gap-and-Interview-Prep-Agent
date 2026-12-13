@@ -1,0 +1,4 @@
+Role: Platform Site Reliability Engineer
+Required Skills: AWS, Docker, Kubernetes, Terraform, Linux, Prometheus, Grafana, Python.
+Preferred Skills: Go, Helm.
+Responsibilities: Ensure 99.95% uptime across AWS Kubernetes clusters using Terraform IaC and Prometheus/Grafana observability.

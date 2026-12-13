@@ -1,0 +1,5 @@
+Name: Priya Verma
+Title: Data Scientist
+Experience: 3 years in predictive modeling and analytics.
+Technical Skills: Python, Pandas, NumPy, Scikit-learn, SQL, Tableau, Git, Jupyter.
+Summary: Built customer churn models using Scikit-learn, Pandas, and NumPy. Authored analytical SQL pipelines and executive Tableau dashboards.

@@ -1,0 +1,4 @@
+Role: Full-Stack Engineer
+Required Skills: TypeScript, React, Node.js, PostgreSQL, Docker, AWS, Git, REST APIs.
+Preferred Skills: Next.js, Redis.
+Responsibilities: Build end-to-end features across React frontend and Node.js backend with PostgreSQL storage.

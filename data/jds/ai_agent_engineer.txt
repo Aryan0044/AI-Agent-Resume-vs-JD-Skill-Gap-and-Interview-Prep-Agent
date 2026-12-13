@@ -1,0 +1,4 @@
+Role: AI Agent Engineer
+Required Skills: Python, LangChain, LangGraph, MCP, Ollama, FastAPI, Docker, Pytest.
+Preferred Skills: Langfuse, Redis.
+Responsibilities: Build deterministic LangGraph agents connected to MCP servers running on local Ollama models with automated evaluation.

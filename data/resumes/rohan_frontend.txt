@@ -1,0 +1,5 @@
+Name: Rohan Deshmukh
+Title: Frontend Developer
+Experience: 3.5 years crafting responsive web applications.
+Technical Skills: JavaScript, TypeScript, React, Next.js, HTML, CSS, Git, GraphQL.
+Summary: Developed component libraries in React and TypeScript, integrated GraphQL endpoints, and optimized Core Web Vitals on Next.js.

@@ -1,0 +1,5 @@
+Name: Aarav Sharma
+Title: Backend Software Engineer
+Experience: 4 years building scalable microservices and APIs.
+Technical Skills: Python, FastAPI, PostgreSQL, Docker, Git, Linux, REST APIs, Redis, Pytest.
+Summary: Designed high-throughput FastAPI services backed by PostgreSQL and Redis. Containerized deployments with Docker and wrote automated Pytest suites.

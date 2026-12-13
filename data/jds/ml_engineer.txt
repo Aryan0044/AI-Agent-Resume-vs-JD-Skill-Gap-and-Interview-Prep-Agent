@@ -1,0 +1,4 @@
+Role: Machine Learning Engineer
+Required Skills: Python, PyTorch, Scikit-learn, Docker, Kubernetes, SQL, AWS, Apache Spark.
+Preferred Skills: MLflow, Kubeflow.
+Responsibilities: Train deep learning models in PyTorch, scale feature pipelines in Apache Spark, and deploy inference services on Kubernetes.

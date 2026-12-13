@@ -1,0 +1,4 @@
+Role: Senior Backend Engineer
+Required Skills: Python, FastAPI, PostgreSQL, Docker, Kubernetes, AWS, Redis, REST APIs.
+Preferred Skills: Terraform, GraphQL.
+Responsibilities: Architect distributed microservices, maintain PostgreSQL databases, and deploy workloads to Kubernetes on AWS.
