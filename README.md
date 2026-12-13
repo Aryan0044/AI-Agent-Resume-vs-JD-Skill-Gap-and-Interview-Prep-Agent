@@ -95,4 +95,4 @@ python3 -m eval.run_eval --mode full
 
 ## 5. Demo Video Link
 
-- **Demo Video:** [Coming Soon]
+- **Demo Video:** https://drive.google.com/file/d/1XNWW_3aatg-V0aHgLbsi1ydy_5ioDnOJ/view?usp=sharing
