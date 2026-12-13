@@ -18,7 +18,7 @@ This project solves both problems using a **Sequential Plan-and-Execute Pipeline
 ## 2. Repository Structure
 
 ```text
-<student-name>-AI-Agent-Resume-vs-JD-Skill-Gap-and-Interview-Prep-Agent/
+Aryan-AI-Agent-Resume-vs-JD-Skill-Gap-and-Interview-Prep-Agent/
 ├── README.md
 ├── .env.example
 ├── pyproject.toml
